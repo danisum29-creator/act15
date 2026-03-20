@@ -1,9 +1,11 @@
 <Solution>
+  <Project Path="cantidadproductos/cantidadproductos.csproj" Id="f042782e-bd5e-4d21-9c3f-7958d57b3628" />
   <Project Path="edad/edad.csproj" />
   <Project Path="estudiantes/estudiantes.csproj" Id="fa17d130-7ca7-4993-81d4-0e453885bc74" />
   <Project Path="fecha/fecha.csproj" Id="80571978-f54f-4e24-8dcc-47e915e07f32" />
   <Project Path="fechaa/fechaa.csproj" Id="fdbbc91c-8a2b-4839-8f54-10a11ec6f1bb" />
   <Project Path="nota/nota.csproj" Id="c9fb09ff-3df3-4461-aa63-dcb9bdaa5f53" />
+  <Project Path="notaest/notaest.csproj" Id="9d344b9c-fa81-4d64-abaf-8a063120a357" />
   <Project Path="parImpar/parImpar.csproj" Id="200d4b20-a277-4163-a553-97292f2b7462" />
   <Project Path="precio/precio.csproj" Id="ae4593aa-c83b-473e-b579-94546e2fc8c9" />
   <Project Path="salario/salario.csproj" Id="9c8ffae4-349b-4420-b67f-7c036e64484f" />
